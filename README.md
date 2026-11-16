@@ -1,6 +1,5 @@
-### Hi there 👋 I’m Edvard (@ecschoye)
+### Hi there 👋 I'm Edvard (@ecschoye)
 
-🎓 MSc Computer Science student at NTNU (specializing in AI & Data Science)
-📍 Oslo
-
----
+💼 Developer at **Eika Gruppen** in Oslo  
+🎓 M.Sc. Computer Science (Sivilingeniør) from NTNU, with a focus on AI & machine learning  
+📍 Oslo, Norway
